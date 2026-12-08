@@ -1,6 +1,6 @@
 {
   "name": "mydevkit",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "description": "mydevkit: small everyday developer tools (passwords, tokens, UUIDs, file hashes)",
   "keywords": [
     "cli",
@@ -49,13 +49,13 @@
   },
   "private": false,
   "dependencies": {
-    "commander": "^15.0.0"
+    "commander": "^15.1.0"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.5.15",
-    "@types/node": "^26.6.5",
+    "@biomejs/biome": "^2.6.10",
+    "@types/node": "^26.6.11",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2",
-    "vitest": "^5.0.3"
+    "vitest": "^5.1.2"
   }
 }
